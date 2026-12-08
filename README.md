@@ -13,9 +13,17 @@ runs without paid cloud infrastructure or paid model-provider calls.
 
 ## About Project
 
-An application sends a model request through the gateway so that policy can be applied consistently across clients. One design decision is especially important for tool use. A tool appearing in a model’s context and a caller having permission to execute that tool are separate decisions. An execution request therefore needs its own authorization check.
+An application sends a model request through the gateway so that policy can be
+applied consistently across clients. One design decision is especially important
+for tool use. A tool appearing in a model’s context and a caller having
+permission to execute that tool are separate decisions. An execution request
+therefore needs its own authorization check.
 
-Follow a request through [docs/architecture.md](docs/architecture.md), then read [docs/tool-execution-authorization.md](docs/tool-execution-authorization.md) for the point where an operation is authorized. The verification and evaluation sections below describe how the project checks those decisions across changes, including the local development path.
+Follow a request through [docs/architecture.md](docs/architecture.md), then read
+[docs/tool-execution-authorization.md](docs/tool-execution-authorization.md) for
+the point where an operation is authorized. The verification and evaluation
+sections below describe how the project checks those decisions across changes,
+including the local development path.
 
 ## Releases
 
